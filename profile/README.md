@@ -33,9 +33,11 @@ Knexyce Co. maintains public channels for community involvement, affiliations, a
 For public cryptocurrency affiliations, coalition involvement, and community support:
 
 **Monero (XMR) Address**
-`833h247c4AdTGvNDwBYrbEc6qwLA8Mfnj5BWf3mQhRK9Z9B7a37SVbG4p1HPdbQUF2R5iqSYhdtdRHemwFpd6p49BVeYpzq`
+```833h247c4AdTGvNDwBYrbEc6qwLA8Mfnj5BWf3mQhRK9Z9B7a37SVbG4p1HPdbQUF2R5iqSYhdtdRHemwFpd6p49BVeYpzq```
+
 **Network**
 Monero Mainnet
+
 **Purpose**
 Centralized public-facing wallet subaddress for Knexyce Co. affiliations, community involvement, and voluntary support.
 > Always verify wallet addresses through official Knexyce communication channels before sending funds.
@@ -44,8 +46,10 @@ Centralized public-facing wallet subaddress for Knexyce Co. affiliations, comm
 
 **Website:**
 https://knexyce.github.io/Knexyce/
+
 **Email:**
 knexyce.auto@proton.me
+
 **Community:**
 https://discord.gg/caWz6HfdMt
 
